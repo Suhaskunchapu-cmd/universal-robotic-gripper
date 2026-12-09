@@ -17,9 +17,9 @@ A team of two was asked to build a **universal gripper for a Kinova robotic arm*
 
 The project was assessed individually, and this repository covers my part.
 
-![Concept animation: the gripper on a Kinova arm picking a rock, an egg and a cube](images/concept_animation.gif)
+![Concept animation: the gripper on a Kinova arm picking a rock, an egg and a cube](concept_animation.gif)
 
-*3D concept animation of what the full system was designed to do.* ▶️ [Watch the full 25-second animation](images/gripper_kinova_animation.mp4)
+*3D concept animation of what the full system was designed to do.* ▶️ [Watch the full 25-second animation](gripper_kinova_animation.mp4)
 
 ## How it works
 
