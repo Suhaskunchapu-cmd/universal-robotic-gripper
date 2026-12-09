@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36096485/README.md)
 # ☕ Universal Robotic Gripper (Granular Jamming with Coffee Grounds)
 
 MSc Robotics & Autonomous Systems dissertation · Aston University, UK (2023–2024)
