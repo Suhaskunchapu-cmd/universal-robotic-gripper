@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36096485/README.md)
 # ☕ Universal Robotic Gripper (Granular Jamming with Coffee Grounds)
 
 MSc Robotics & Autonomous Systems dissertation · Aston University, UK (2023–2024)
@@ -8,6 +9,19 @@ A low-cost **universal soft gripper** that can pick up objects of almost any sha
 
 ▶️ [Watch the full demo clip](images/gripper_demo.mp4)
 
+## The project brief
+
+A team of two was asked to build a **universal gripper for a Kinova robotic arm** that could pick up objects of irregular shapes on its own. The work was split into two parts:
+
+- **Gripper design and build (my part):** design a gripper that mounts directly on the Kinova arm and can hold any shape.
+- **Automatic picking code (my teammate's part):** software so the arm finds and picks objects by itself. This worked in simulation but wasn't completed on the real robot, so the gripper was tested on its own.
+
+The project was assessed individually, and this repository covers my part.
+
+![Concept animation: the gripper on a Kinova arm picking a rock, an egg and a cube](images/concept_animation.gif)
+
+*3D concept animation of what the full system was designed to do.* ▶️ [Watch the full 25-second animation](images/gripper_kinova_animation.mp4)
+
 ## How it works
 
 1. **Soft state:** the coffee-filled membrane is loose and flows around the object's shape.
@@ -17,7 +31,7 @@ A low-cost **universal soft gripper** that can pick up objects of almost any sha
 
 ## My design
 
-- **Gripper body and base designed in Fusion 360**, focused on vacuum-seal integrity, easy membrane attachment, low material use and mounting to a standard robotic arm.
+- **Gripper body and base designed in Fusion 360**, focused on vacuum-seal integrity, easy membrane attachment, low material use and a mount designed to fit the **Kinova robotic arm**.
 - **3D printed in PETG** on a Prusa i3 MK3S+ (0.4 mm nozzle, 0.2 mm layers, 20% cubic infill, 240 °C), with light sanding and acetone-vapour treatment for better air-tightness.
 - **Membrane:** tested latex, silicone and TPU; latex was chosen for its flexibility and durability.
 - **Granular medium:** dark-roast ground coffee, ground to a medium-fine setting, dried and stored with silica gel to control moisture.
